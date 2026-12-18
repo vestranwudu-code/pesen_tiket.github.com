@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fa;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #003b5c;
+    color: white;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.logo h1 {
+    font-size: 25px;
+}
+
+.logo h3 {
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(
+        rgba(0, 40, 70, 0.6),
+        rgba(0, 40, 70, 0.6)
+    ),
+    url('gambar/padar.jpg');
+
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 110px 20px;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+/* CONTAINER */
+.container {
+    padding: 50px 7%;
+}
+
+.container h2 {
+    color: #003b5c;
+    margin-bottom: 10px;
+}
+
+/* PRODUK */
+.produk {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.foto-wisata {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.isi-card {
+    padding: 20px;
+}
+
+.isi-card h3 {
+    color: #003b5c;
+    margin-bottom: 10px;
+}
+
+.isi-card p {
+    margin-bottom: 12px;
+    color: #555;
+}
+
+.isi-card h4 {
+    color: #e67e22;
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    background: #008cba;
+    color: white;
+    padding: 11px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background: #005f80;
+}
+
+/* FOOTER */
+footer {
+    background: #003b5c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .navbar {
+        gap: 15px;
+    }
+
+    nav a {
+        margin-left: 5px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+}
